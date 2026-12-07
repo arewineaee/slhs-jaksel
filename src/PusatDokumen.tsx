@@ -40,23 +40,7 @@ const dokumen = [
   },
 ]
 
-const layanan = [
-  {
-    judul: 'Narahubung Informasi SLHS',
-    deskripsi: 'Dokumen informasi kontak layanan pengajuan SLHS.',
-    url: 'https://drive.google.com/file/d/1vWeo5zCFK3j0dC5cV_KKe5xhedrEM8GR/view?usp=sharing',
-  },
-  {
-    judul: 'Buku Tamu',
-    deskripsi: 'Formulir buku tamu layanan informasi.',
-    url: 'https://docs.google.com/document/d/1HWUdG5k49vmlo9xnJfcUOs301PDtZnK1/edit?usp=sharing',
-  },
-  {
-    judul: 'Layanan Pengaduan',
-    deskripsi: 'Akses informasi layanan pengaduan.',
-    url: 'https://drive.google.com/file/d/19VYorHO4rrst_wtGJg0ayybu8LY9_l-w/view?usp=sharing',
-  },
-]
+
 
 function PusatDokumen() {
   return (
