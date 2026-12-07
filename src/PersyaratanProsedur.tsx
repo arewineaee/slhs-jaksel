@@ -421,9 +421,9 @@ function PersyaratanProsedur() {
         <span className="guide-eyebrow">REFERENSI REGULASI</span>
         <h2>Dasar Hukum</h2>
         <p>
-          Informasi pada halaman ini merujuk pada publikasi Dinkes DKI
-          Jakarta dan regulasi perizinan subsektor kesehatan.
+         Ketentuan dan penerbitan Sertifikat Laik Higiene Sanitasi (SLHS) diatur melalui regulasi berikut:
         </p>
+
 
         <a
           href="https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025"
