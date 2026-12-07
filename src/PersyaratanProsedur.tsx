@@ -120,6 +120,155 @@ const prosedur = [
   },
 ];
 
+function getStatusClass(value: string) {
+  if (value.includes("SLHS")) return "status-slhs";
+  if (value.includes("Label HSP")) return "status-hsp";
+  return "status-none";
+}
+
+function AlurPenerbitanBagan() {
+  return (
+    <div className="flow-chart-card">
+      <div className="flow-chart-header">
+        <span className="flow-chart-badge">DIAGRAM ALUR</span>
+        <h3>Alur Penerbitan SLHS</h3>
+      </div>
+
+      <div className="flow-chart-scroll">
+        <svg
+          viewBox="0 0 960 470"
+          className="flow-chart-svg"
+          role="img"
+          aria-label="Diagram Alur Penerbitan SLHS"
+        >
+          <defs>
+            <marker
+              id="arrow-dark"
+              viewBox="0 0 10 10"
+              refX="8"
+              refY="5"
+              markerWidth="6"
+              markerHeight="6"
+              orient="auto-start-reverse"
+            >
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+            </marker>
+          </defs>
+
+          {/* ================= GARIS & PANAH ================= */}
+          <line x1="120" y1="65" x2="215" y2="65" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+          <line x1="510" y1="65" x2="625" y2="65" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+
+          <path
+            d="M 735 110 L 735 148 L 80 148 L 80 215"
+            fill="none"
+            stroke="#475569"
+            strokeWidth="2.5"
+            markerEnd="url(#arrow-dark)"
+          />
+
+          <path
+            d="M 845 65 L 915 65 L 915 175 L 610 175 L 610 215"
+            fill="none"
+            stroke="#475569"
+            strokeWidth="2.5"
+            markerEnd="url(#arrow-dark)"
+          />
+
+          <line x1="530" y1="250" x2="435" y2="250" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+          <line x1="690" y1="250" x2="765" y2="250" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+          <line x1="610" y1="285" x2="610" y2="325" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+          <line x1="270" y1="250" x2="155" y2="250" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+
+          <path
+            d="M 530 355 L 350 355 L 350 290"
+            fill="none"
+            stroke="#475569"
+            strokeWidth="2.5"
+            markerEnd="url(#arrow-dark)"
+          />
+
+          <path
+            d="M 690 355 L 845 355 L 845 290"
+            fill="none"
+            stroke="#475569"
+            strokeWidth="2.5"
+            markerEnd="url(#arrow-dark)"
+          />
+
+          <path
+            d="M 925 250 L 948 250 L 948 430 L 915 430"
+            fill="none"
+            stroke="#475569"
+            strokeWidth="2.5"
+            markerEnd="url(#arrow-dark)"
+          />
+
+          <line x1="720" y1="430" x2="575" y2="430" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+          <line x1="390" y1="430" x2="135" y2="430" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+          <line x1="80" y1="285" x2="80" y2="400" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
+
+          {/* ================= LABEL KEPUTUSAN ================= */}
+          <rect x="595" y="136" width="90" height="22" rx="6" fill="#dc2626" />
+          <text x="640" y="151" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="700">Tidak Sesuai</text>
+
+          <rect x="855" y="75" width="52" height="22" rx="6" fill="#176b50" />
+          <text x="881" y="90" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="700">Sesuai</text>
+
+          <rect x="365" y="344" width="150" height="22" rx="6" fill="#dc2626" />
+          <text x="440" y="359" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="700">Perbaikan Tidak Dilakukan</text>
+
+          <rect x="705" y="344" width="125" height="22" rx="6" fill="#176b50" />
+          <text x="767" y="359" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="700">Dilakukan Perbaikan</text>
+
+          {/* ================= NODE / KOTAK TAHAPAN ================= */}
+          <rect x="30" y="43" width="90" height="44" rx="22" fill="#104c3b" />
+          <text x="75" y="70" textAnchor="middle" fill="#fff" fontSize="13" fontWeight="700">Mulai</text>
+
+          <rect x="220" y="25" width="290" height="80" rx="14" fill="#176b50" />
+          <text x="365" y="48" textAnchor="middle" fill="#fff" fontSize="12.5" fontWeight="700">Pelaku Usaha Mengajukan</text>
+          <text x="365" y="66" textAnchor="middle" fill="#fff" fontSize="12.5" fontWeight="700">SLHS melalui OSS PB-UMKU</text>
+          <text x="365" y="84" textAnchor="middle" fill="#e2f1ec" fontSize="12">dengan Mengunggah Persyaratan</text>
+
+          <rect x="630" y="25" width="215" height="80" rx="14" fill="#176b50" />
+          <text x="737" y="52" textAnchor="middle" fill="#fff" fontSize="12.5" fontWeight="700">Verifikasi Persyaratan</text>
+          <text x="737" y="70" textAnchor="middle" fill="#fff" fontSize="12.5" fontWeight="700">yang Diunggah</text>
+
+          <rect x="15" y="220" width="135" height="62" rx="12" fill="#dc2626" />
+          <text x="82" y="247" textAnchor="middle" fill="#fff" fontSize="12.5" fontWeight="700">Permohonan</text>
+          <text x="82" y="264" textAnchor="middle" fill="#fff" fontSize="12.5" fontWeight="700">Ditolak</text>
+
+          <rect x="275" y="220" width="155" height="62" rx="12" fill="#facc15" />
+          <text x="352" y="247" textAnchor="middle" fill="#1e293b" fontSize="12.5" fontWeight="700">Tidak Memenuhi</text>
+          <text x="352" y="264" textAnchor="middle" fill="#1e293b" fontSize="12.5" fontWeight="700">Syarat</text>
+
+          <rect x="535" y="220" width="150" height="62" rx="12" fill="#176b50" />
+          <text x="610" y="247" textAnchor="middle" fill="#fff" fontSize="12.5" fontWeight="700">Verifikasi</text>
+          <text x="610" y="264" textAnchor="middle" fill="#fff" fontSize="12.5" fontWeight="700">Lapangan</text>
+
+          <rect x="770" y="220" width="150" height="62" rx="12" fill="#facc15" />
+          <text x="845" y="247" textAnchor="middle" fill="#1e293b" fontSize="12.5" fontWeight="700">Memenuhi</text>
+          <text x="845" y="264" textAnchor="middle" fill="#1e293b" fontSize="12.5" fontWeight="700">Syarat (MS)</text>
+
+          <rect x="535" y="330" width="150" height="54" rx="12" fill="#facc15" />
+          <text x="610" y="353" textAnchor="middle" fill="#1e293b" fontSize="12.5" fontWeight="700">MS dengan</text>
+          <text x="610" y="370" textAnchor="middle" fill="#1e293b" fontSize="12.5" fontWeight="700">Perbaikan</text>
+
+          <rect x="725" y="398" width="185" height="64" rx="12" fill="#176b50" />
+          <text x="817" y="420" textAnchor="middle" fill="#fff" fontSize="12" fontWeight="700">Pembuatan</text>
+          <text x="817" y="436" textAnchor="middle" fill="#fff" fontSize="12" fontWeight="700">Rekomendasi Teknis</text>
+
+          <rect x="395" y="405" width="175" height="50" rx="12" fill="#16a34a" />
+          <text x="482" y="435" textAnchor="middle" fill="#fff" fontSize="13" fontWeight="700">SLHS Diterbitkan</text>
+
+          <rect x="30" y="408" width="100" height="44" rx="22" fill="#104c3b" />
+          <text x="80" y="435" textAnchor="middle" fill="#fff" fontSize="13" fontWeight="700">Selesai</text>
+        </svg>
+      </div>
+    </div>
+  );
+}
+
 function PersyaratanProsedur() {
   return (
     <main className="slhs-guide">
@@ -154,6 +303,7 @@ function PersyaratanProsedur() {
           <table className="guide-table">
             <thead>
               <tr>
+                <th>No.</th>
                 <th>KBLI</th>
                 <th>Jenis Usaha</th>
                 <th>Mikro</th>
@@ -164,33 +314,21 @@ function PersyaratanProsedur() {
             </thead>
 
             <tbody>
-              {jenisTPP.map((item) => (
+              {jenisTPP.map((item, index) => (
                 <tr key={item.kbli}>
+                  <td className="guide-row-number">{index + 1}</td>
                   <td className="guide-kbli">{item.kbli}</td>
                   <td className="guide-business-name">{item.nama}</td>
-                  <td>{item.mikro}</td>
-                  <td>{item.kecil}</td>
-                  <td>{item.menengah}</td>
-                  <td>{item.besar}</td>
+                  <td className={getStatusClass(item.mikro)}>{item.mikro}</td>
+                  <td className={getStatusClass(item.kecil)}>{item.kecil}</td>
+                  <td className={getStatusClass(item.menengah)}>
+                    {item.menengah}
+                  </td>
+                  <td className={getStatusClass(item.besar)}>{item.besar}</td>
                 </tr>
               ))}
             </tbody>
           </table>
-        </div>
-
-        <div className="guide-note">
-          <strong>Perlu diperhatikan</strong>
-          <p>
-            Label HSP adalah Label Higiene Sanitasi Pangan. Tanda "—"
-            berarti tidak ada kategori yang dicantumkan pada tabel acuan
-            Dinkes DKI Jakarta, bukan berarti usaha tersebut otomatis
-            bebas dari seluruh kewajiban higiene sanitasi.
-          </p>
-          <p>
-            Tabel ini mengikuti publikasi Dinkes DKI Jakarta. Pastikan
-            kembali klasifikasi KBLI, skala usaha, dan persyaratan terbaru
-            melalui OSS sebelum mengajukan permohonan.
-          </p>
         </div>
       </section>
 
@@ -251,6 +389,17 @@ function PersyaratanProsedur() {
         >
           Buka Portal OSS <span aria-hidden="true">↗</span>
         </a>
+
+        <AlurPenerbitanBagan />
+
+        <div className="video-container">
+          <iframe
+            src="https://drive.google.com/file/d/19LOU-ZBl6TxVsxvb6qoiD_t_JJNy2duE/preview"
+            title="Video Panduan Pengajuan SLHS"
+            allow="autoplay"
+            allowFullScreen
+          />
+        </div>
       </section>
 
       <section className="guide-section">
@@ -259,11 +408,10 @@ function PersyaratanProsedur() {
           <div>
             <h2>Masa Berlaku SLHS</h2>
             <p>
-              Berdasarkan informasi Dinkes DKI Jakarta, SLHS berlaku
-              selama lima tahun sejak diterbitkan. Pengajuan perpanjangan
-              disebutkan paling lambat tiga bulan sebelum masa berlaku
-              berakhir. Konfirmasikan kembali ketentuan yang berlaku
-              kepada instansi berwenang.
+              SLHS berlaku
+              selama 5 tahun sejak diterbitkan. Pengajuan perpanjangan
+              disebutkan paling lambat 3 bulan sebelum masa berlaku
+              berakhir.
             </p>
           </div>
         </div>
