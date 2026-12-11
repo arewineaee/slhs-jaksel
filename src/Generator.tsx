@@ -28,7 +28,6 @@ function formatDate(date: string | null) {
   })
 }
 
-// Menggambar nomor sertifikat mengikuti lengkungan bawah logo
 
 function drawCurvedText(
   ctx: CanvasRenderingContext2D,
@@ -40,7 +39,6 @@ function drawCurvedText(
   const centerX = CANVAS_SIZE / 2
   const centerY = CANVAS_SIZE / 2
 
-  // Lebih dekat ke lingkaran utama logo
   const radius = 220
 
   ctx.save()
@@ -108,10 +106,8 @@ async function renderLogo(
       reject(new Error('Logo template gagal dimuat.'))
   })
 
-  // Mempertahankan ukuran dan posisi template logo
   ctx.drawImage(image, 150, 150, 700, 700)
 
-  // Tambahkan nomor sertifikat pada lengkungan bawah
   drawCurvedText(ctx, certificateNumber)
 }
 
@@ -414,7 +410,6 @@ export default function Generator() {
           </div>
         </section>
 
-        {/* PANEL KANAN */}
         <section className="logo-preview-panel">
           <div className="preview-heading">
             <span className="step-number">02</span>

@@ -155,7 +155,6 @@ function AlurPenerbitanBagan() {
             </marker>
           </defs>
 
-          {/* ================= GARIS & PANAH ================= */}
           <line x1="120" y1="65" x2="215" y2="65" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
           <line x1="510" y1="65" x2="625" y2="65" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
 
@@ -208,7 +207,6 @@ function AlurPenerbitanBagan() {
           <line x1="390" y1="430" x2="135" y2="430" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
           <line x1="80" y1="285" x2="80" y2="400" stroke="#475569" strokeWidth="2.5" markerEnd="url(#arrow-dark)" />
 
-          {/* ================= LABEL KEPUTUSAN ================= */}
           <rect x="595" y="136" width="90" height="22" rx="6" fill="#dc2626" />
           <text x="640" y="151" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="700">Tidak Sesuai</text>
 
@@ -221,7 +219,6 @@ function AlurPenerbitanBagan() {
           <rect x="705" y="344" width="125" height="22" rx="6" fill="#176b50" />
           <text x="767" y="359" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="700">Dilakukan Perbaikan</text>
 
-          {/* ================= NODE / KOTAK TAHAPAN ================= */}
           <rect x="30" y="43" width="90" height="44" rx="22" fill="#104c3b" />
           <text x="75" y="70" textAnchor="middle" fill="#fff" fontSize="13" fontWeight="700">Mulai</text>
 

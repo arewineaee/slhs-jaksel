@@ -103,7 +103,6 @@
   }
 }
 
-/* Kode lama kamu tetap dibiarkan */
 .contact-icon {
   display: grid;
   width: 46px;
@@ -116,7 +115,6 @@
   font-size: 21px;
 }
 
-/* Cukup tambahkan blok ini di bawahnya */
 .contact-icon svg {
   width: 22px;
   height: 22px;
